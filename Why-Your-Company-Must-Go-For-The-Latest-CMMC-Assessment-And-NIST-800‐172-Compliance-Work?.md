@@ -1,0 +1,13 @@
+If your company is working for the government project, you should complete the CMMC assessment and the NIST 800-172 compliance work. If you are confused, why is that so, we have the CMMC marketplace team talking to us in this press release about the same.
+
+One of the CMMC Marketplace website managers talked, commenting, “CMMC is the necessary vehicle or program initiated by DoD in 2018. This was the initiative introduced to negate the non-compliance work for the agencies or contractors working on the sensitive data and other government projects. This initiative has also found more than 300,000 organizations since the starting of the same to fall into its scope. The major focus is to ensure that the CUI data used by the agencies or the government-funded companies are safe, secure, and reliable.”
+
+Another member working at the CMMC Marketplace talked to us. She said, “CMMC and NIST 800-172 protocols are quite mandatory for those who regularly deal with the data that has information about what the government is planning for the general public. This is the utmost and highest level of security that requires CMMC certification and IT support as well. The existing CMMC has five levels of security for which the companies or agencies can apply. The level one security is the lowest or the basic one. The level five assessment and security services are robust, impenetrable, and stricter than ever. Companies under the level five [CMMC assessment](https://cmmcmarketplace.org/events) are secured from the virus or other attacks online. They can continue to process, store, edit, and access the government data without having to worry about possible online threats on the cloud-based server.”
+
+“All contractors, including the sub-contractors, have to fulfill the compliance of [NIST 800-172](https://cmmcmarketplace.org/official-resources) and NIST 800-173. Otherwise, they all can end up losing the contract with the government. The CUI reports and data can be manuals, tech reports, tech orders, datasets, specifications, computer software, executable codes, etc. Thus, these assessments and the compliance work help the contractors deal with the CUI data more easily and in comfort.” This was the detailed information given to us by the senior official at CMMC Marketplace.  
+
+Summary:
+
+This press release tells you why you must go for the latest CMMC assessment programs and the NIST 800-172 & NIST 800-173 compliance work when working for the government projects. We got the team of CMMC Marketplace to give us full information on the same.
+
+For more information, visit our website https://cmmcmarketplace.org/
